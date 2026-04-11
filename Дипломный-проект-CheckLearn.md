@@ -28,15 +28,15 @@
 
 ## Диаграмма вариантов использования
 
-<img src="media/image1.png" width="500">
+<img src="https://github.com/user-attachments/assets/90bfc65b-42df-490a-9212-e65d568c35aa" width="500">
 
 ## Диаграмма классов
 
-<img src="media/image2.png" width="500">
+<img src="https://github.com/user-attachments/assets/38a07c7b-33cc-4691-8f29-56fc567411ca" width="500">
 
 ## Диаграмма компонентов
 
-<img src="media/image3.png" width="500">
+<img src="https://github.com/user-attachments/assets/3ccba005-15bc-4655-98eb-59f5259f9be7" width="500">
 
 ## Средства разработки
 
