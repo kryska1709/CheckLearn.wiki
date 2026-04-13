@@ -50,48 +50,48 @@
 
 ### Экран камеры
 
-![Экран камеры](https://github.com/user-attachments/assets/a9623ad3-2f9b-42aa-b435-9089197248f2){height="600dp"}
+<img src="https://github.com/user-attachments/assets/a9623ad3-2f9b-42aa-b435-9089197248f2"  height="600dp">
 
 ### Экран проверки задания
 
-![Экран проверки задания 1](https://github.com/user-attachments/assets/8b08955d-eb1f-4e8f-bf9a-fc7afe1599bb){height="600dp"}
-![Экран проверки задания 2](https://github.com/user-attachments/assets/4d927383-cf9f-4cfe-9ffb-f155e203f3a8){height="600dp"}
+<img src="https://github.com/user-attachments/assets/8b08955d-eb1f-4e8f-bf9a-fc7afe1599bb" height="600dp">
+<img src="https://github.com/user-attachments/assets/4d927383-cf9f-4cfe-9ffb-f155e203f3a8" height="600dp">
 
 ### Экран подтверждения задания
 
-![Экран подтверждения задания](https://github.com/user-attachments/assets/0f32dc7f-9fd4-4823-ad9b-452b801f9e61){height="600dp"}
+<img src="https://github.com/user-attachments/assets/0f32dc7f-9fd4-4823-ad9b-452b801f9e61" height="600dp">
 
 ### Экран теста
 
-![Экран теста](https://github.com/user-attachments/assets/c0cea512-1594-4a8d-8120-dd56204ee42d){height="600dp"}
+<img src="https://github.com/user-attachments/assets/c0cea512-1594-4a8d-8120-dd56204ee42d" height="600dp">
 
 ### Окно результата
 
-![Окно результата](https://github.com/user-attachments/assets/ac87d0e2-217c-44b8-93ad-d76535cea2ae){height="600dp"}
+<img src="https://github.com/user-attachments/assets/ac87d0e2-217c-44b8-93ad-d76535cea2ae" height="600dp">
 
 ### Экран истории
 
-![Экран истории](https://github.com/user-attachments/assets/99aa5920-ba07-4e26-8d07-4a2bee763529){height="600dp"}
+<img src="https://github.com/user-attachments/assets/99aa5920-ba07-4e26-8d07-4a2bee763529" height="600dp">
 
 ### Экран профиля
 
-![Экран профиля](https://github.com/user-attachments/assets/dc77383b-55b8-4282-8861-7f3077db7db4){height="600dp"}
+<img src="https://github.com/user-attachments/assets/dc77383b-55b8-4282-8861-7f3077db7db4" height="600dp">
 
 ### Экран "О приложении"
 
-![Экран "О приложении"](https://github.com/user-attachments/assets/beff1bfc-a513-4166-992f-ae42de7dbed8){height="600dp"}
+<img src="https://github.com/user-attachments/assets/beff1bfc-a513-4166-992f-ae42de7dbed8" height="600dp">
 
 ### Навигационная панель гостя и пользователя
 
-![Навигационная панель гостя и пользователя](https://github.com/user-attachments/assets/b52ba333-6b05-43e3-a01b-5d6e3beb4a53){height="600dp"}
+<img src="https://github.com/user-attachments/assets/b52ba333-6b05-43e3-a01b-5d6e3beb4a53" height="600dp">
 
 ### Навигационная панель учителя
 
-![Навигационная панель учителя](https://github.com/user-attachments/assets/c4894cd5-3bc9-465b-9080-7f61b21fafa2){height="600dp"}
+<img src="https://github.com/user-attachments/assets/c4894cd5-3bc9-465b-9080-7f61b21fafa2" height="600dp">
 
 ### Кабинет учителя
 
-![Кабинет учителя](https://github.com/user-attachments/assets/9a63162e-2c21-4daa-af25-999b1d37e8c0){height="600dp"}
+<img src="https://github.com/user-attachments/assets/9a63162e-2c21-4daa-af25-999b1d37e8c0" height="600dp">
 
 ## Тестирование
 
