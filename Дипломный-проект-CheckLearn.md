@@ -50,44 +50,48 @@
 
 ### Экран камеры
 
-![Экран камеры](media/image4.jpeg){height="600dp"}
+![Экран камеры](https://github.com/user-attachments/assets/a9623ad3-2f9b-42aa-b435-9089197248f2){height="600dp"}
 
 ### Экран проверки задания
 
-![Экран проверки задания 1](media/image5.jpeg){height="600dp"}
-![Экран проверки задания 2](media/image6.jpeg){height="600dp"}
+![Экран проверки задания 1](https://github.com/user-attachments/assets/8b08955d-eb1f-4e8f-bf9a-fc7afe1599bb){height="600dp"}
+![Экран проверки задания 2](https://github.com/user-attachments/assets/4d927383-cf9f-4cfe-9ffb-f155e203f3a8){height="600dp"}
 
 ### Экран подтверждения задания
 
-![Экран подтверждения задания](media/image7.jpeg){height="600dp"}
+![Экран подтверждения задания](https://github.com/user-attachments/assets/0f32dc7f-9fd4-4823-ad9b-452b801f9e61){height="600dp"}
 
 ### Экран теста
 
-![Экран теста](media/image8.jpeg){height="600dp"}
+![Экран теста](https://github.com/user-attachments/assets/c0cea512-1594-4a8d-8120-dd56204ee42d){height="600dp"}
 
 ### Окно результата
 
-![Окно результата](media/image9.jpeg){height="600dp"}
+![Окно результата](https://github.com/user-attachments/assets/ac87d0e2-217c-44b8-93ad-d76535cea2ae){height="600dp"}
 
 ### Экран истории
 
-![Экран истории](media/image10.jpeg){height="600dp"}
+![Экран истории](https://github.com/user-attachments/assets/99aa5920-ba07-4e26-8d07-4a2bee763529){height="600dp"}
 
 ### Экран профиля
 
-![Экран профиля](media/image11.jpeg){height="600dp"}
+![Экран профиля](https://github.com/user-attachments/assets/dc77383b-55b8-4282-8861-7f3077db7db4){height="600dp"}
+
+### Экран "О приложении"
+
+![Экран "О приложении"](https://github.com/user-attachments/assets/beff1bfc-a513-4166-992f-ae42de7dbed8){height="600dp"}
 
 ### Навигационная панель гостя и пользователя
 
-![Навигационная панель гостя и пользователя](media/image12.jpeg){height="600dp"}
+![Навигационная панель гостя и пользователя](https://github.com/user-attachments/assets/b52ba333-6b05-43e3-a01b-5d6e3beb4a53){height="600dp"}
 
 ### Навигационная панель учителя
 
-![Навигационная панель учителя](media/image13.jpeg){height="600dp"}
+![Навигационная панель учителя](https://github.com/user-attachments/assets/c4894cd5-3bc9-465b-9080-7f61b21fafa2){height="600dp"}
 
 ### Кабинет учителя
 
-![Кабинет учителя](media/image14.jpeg){height="600dp"}
+![Кабинет учителя](https://github.com/user-attachments/assets/9a63162e-2c21-4daa-af25-999b1d37e8c0){height="600dp"}
 
 ## Тестирование
 
@@ -104,7 +108,7 @@
 
 ### Интеграционное тестирование
 
-![Интеграционное тестирование](media/image15.png){height="600dp"}
+![Интеграционное тестирование](https://github.com/user-attachments/assets/fe290b00-f524-4ba7-a130-a30444e9fc28){height="600dp"}
 
 #### Основные тестовые пути
 
@@ -137,7 +141,7 @@
 
 Системное тестирование проводилось с помощью Android Profiler.
 
-![Системное тестирование](media/image16.png){height="600dp"}
+![Системное тестирование](https://github.com/user-attachments/assets/4f0e03db-c610-44c7-af0c-5622ebf14c3e){weight="800dp"}
 
 ## Заключение
 
